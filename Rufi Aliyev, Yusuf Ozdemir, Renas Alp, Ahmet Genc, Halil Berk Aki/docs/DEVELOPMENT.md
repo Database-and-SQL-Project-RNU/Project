@@ -83,7 +83,7 @@ Other scripts:
 The pages load instantly from Vercel's CDN. The API runs as one function (`api/index.js`), and the database is Neon PostgreSQL. Both have free plans, and nothing needs to stay running.
 
 1. Push this repository to GitHub.
-2. On vercel.com: **Add New → Project**, import the repository. In this shared repository, set **Root Directory** to `Group-4750-NoSQL-Course`. Vercel then reads `vercel.json` (Vite build, `/api` function, security headers).
+2. On vercel.com: **Add New → Project**, import the repository. In this shared repository, set **Root Directory** to `Rufi Aliyev, Yusuf Ozdemir, Renas Alp, Ahmet Genc, Halil Berk Aki`. Vercel then reads `vercel.json` (Vite build, `/api` function, security headers).
 3. Under **Environment Variables** add `ADMIN_EMAIL`, then **Deploy**. Until a database is connected, the pages load but sign-in shows an error.
 4. In the project: **Storage → Create Database → Neon**. Pick the free plan and a region near the functions (Vercel's default is Washington, D.C., so AWS US East 1), and connect it to all environments with the default variable names. This adds `DATABASE_URL` and `DATABASE_URL_UNPOOLED`.
 5. **Deployments → Redeploy**. The first API request creates the tables.

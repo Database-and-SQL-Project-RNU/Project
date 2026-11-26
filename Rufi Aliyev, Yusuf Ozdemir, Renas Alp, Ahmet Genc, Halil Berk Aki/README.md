@@ -298,7 +298,7 @@ flowchart LR
 Requirements: **Node.js 22.12 or newer**. You do not need to install PostgreSQL: the dev script downloads and runs an embedded one.
 
 ```bash
-cd Group-4750-NoSQL-Course
+cd "Rufi Aliyev, Yusuf Ozdemir, Renas Alp, Ahmet Genc, Halil Berk Aki"
 npm install
 cp .env.example .env     # set ADMIN_EMAIL to the email you will sign up with
 npm run dev              # PostgreSQL on :5433, API on :3001, app on :5173
@@ -306,14 +306,14 @@ npm run dev              # PostgreSQL on :5433, API on :3001, app on :5173
 
 Open http://localhost:5173 and sign up with your `ADMIN_EMAIL` to become the admin teacher. `npm test` runs the API tests against the local database.
 
-**Deploy your own copy:** import this repository on Vercel with **Root Directory** set to `Group-4750-NoSQL-Course`, add a Neon database from the Storage tab (variable prefix `DATABASE`), set `ADMIN_EMAIL`, then redeploy. The full steps, environment variables and the Render alternative are in the [developer guide](docs/DEVELOPMENT.md).
+**Deploy your own copy:** import this repository on Vercel with **Root Directory** set to `Rufi Aliyev, Yusuf Ozdemir, Renas Alp, Ahmet Genc, Halil Berk Aki`, add a Neon database from the Storage tab (variable prefix `DATABASE`), set `ADMIN_EMAIL`, then redeploy. The full steps, environment variables and the Render alternative are in the [developer guide](docs/DEVELOPMENT.md).
 
 ---
 
 ## Project structure
 
 ```text
-Group-4750-NoSQL-Course/
+Rufi Aliyev, Yusuf Ozdemir, Renas Alp, Ahmet Genc, Halil Berk Aki/
 ├── api/index.js           Vercel entry: runs the Express API as one function
 ├── server/
 │   ├── index.js           Express app: security headers, rate limits, /api

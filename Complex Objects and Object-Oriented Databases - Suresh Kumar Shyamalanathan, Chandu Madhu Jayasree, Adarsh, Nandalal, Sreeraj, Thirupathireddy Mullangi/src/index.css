@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Subtle architectural blueprint grid for hero and diagram surfaces */
+.blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(49, 46, 129, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(49, 46, 129, 0.045) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.blueprint-grid-dark {
+  background-color: #131632;
+  background-image:
+    linear-gradient(to right, rgba(129, 140, 248, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(129, 140, 248, 0.07) 1px, transparent 1px),
+    linear-gradient(145deg, #1e1b4b 0%, #0f172a 100%);
+  background-size: 24px 24px, 24px 24px, 100% 100%;
+}
+
+/* Tactile hover cards & primary buttons (compositor-friendly, <= 200ms) */
+.card-interactive {
+  transition:
+    transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card-interactive:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 24px -10px rgba(49, 46, 129, 0.16), 0 4px 10px -6px rgba(15, 23, 42, 0.06);
+}
+
+.card-interactive:active:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.btn-lift {
+  transition:
+    transform 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-lift:hover:not(:disabled) {
+  transform: translateY(-1.5px);
+  box-shadow: 0 8px 18px -6px rgba(49, 46, 129, 0.28);
+}
+
+.btn-lift:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-interactive,
+  .btn-lift {
+    transition: none !important;
+  }
+  .card-interactive:hover:not(:disabled),
+  .btn-lift:hover:not(:disabled) {
+    transform: none !important;
+  }
+}
+
+/* Custom subtle scrollbars for SQL console and code panels */
+.console-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.console-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.console-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 3px;
+}
+
+.console-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.55);
+}

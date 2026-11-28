@@ -1,0 +1,6 @@
+{
+  "name": "Complex Objects & Object-Oriented Databases",
+  "description": "Interactive 90-minute course module and browser SQL/JSONB workbench: explain the object model, build a media catalog from empty schema to actor search, and defend architectural trade-offs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

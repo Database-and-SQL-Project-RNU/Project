@@ -1,0 +1,6 @@
+{
+  "name": "Object-Relational Databases (ORDBMS) — Interactive Module",
+  "description": "Interactive 90-minute course module and browser SQL/JSONB workbench: explain the object-relational model, build a campus directory from empty schema to GIN index, and defend architectural trade-offs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
